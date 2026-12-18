@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>선발 알람 — 개인정보처리방침 / プライバシーポリシー / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px;
+         font-family: -apple-system, Roboto, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Hiragino Sans", "Noto Sans JP", Helvetica, Arial, sans-serif;
+         line-height: 1.7; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { opacity: .7; font-size: .9rem; }
+  .langs { font-size: .95rem; }
+  .langs a { margin-right: 12px; }
+  hr { margin: 3rem 0; border: none; border-top: 1px solid rgba(128,128,128,.3); }
+</style>
+</head>
+<body>
+
+<p class="langs"><a href="#ko">한국어</a><a href="#ja">日本語</a><a href="#en">English</a></p>
+
+<!-- ============ 한국어 ============ -->
+<h1 id="ko">선발 알람 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 17일</p>
+
+<p><strong>선발 알람</strong>(이하 "앱")은 응원하는 축구 선수가 선발로 나올 때만 알람을 울려 주는 Android 앱입니다. 앱은 회원가입이나 로그인 없이 동작하며, 이름·이메일·전화번호·위치 같은 개인을 알아볼 수 있는 정보를 수집하지 않습니다.</p>
+
+<h2>1. 기기 안에만 저장하는 정보</h2>
+<p>다음 정보는 사용자의 기기 안에만 저장되며, 개발자에게 전송되지 않습니다.</p>
+<ul>
+  <li>응원하는 선수, 알람 설정(킥오프 몇 분 전, 수면 시간, 소리·진동 등)</li>
+  <li>경기 일정과 선발 여부 결과(알람을 맞추기 위한 사본)</li>
+  <li>경기별로 고른 받는 방식(알람·소식·받지 않기)</li>
+</ul>
+<p>앱을 삭제하면 이 정보도 함께 삭제됩니다.</p>
+
+<h2>2. Android 자동 백업</h2>
+<p>Android의 자동 백업 기능이 켜져 있으면, 위 1번의 설정 정보가 사용자 본인의 Google 계정 백업 공간에 저장되어 기기를 바꾸거나 앱을 다시 설치할 때 복원됩니다. 이 백업은 Google이 관리하며 개발자는 내용을 볼 수 없습니다. 기기의 설정 &gt; Google &gt; 백업에서 끄거나 삭제할 수 있습니다.</p>
+
+<h2>3. 알림(푸시)</h2>
+<p>선발 여부를 알려 주기 위해 Google의 Firebase Cloud Messaging(FCM)을 사용합니다. 앱은 고른 선수의 알림 주제(예: 선수 번호)를 구독하며, 이때 Google이 기기에 알림을 보내기 위한 식별자를 발급합니다. 개발자의 서버는 이 식별자를 받거나 저장하지 않으며, 선수별 주제로만 알림을 보냅니다. 따라서 개발자는 누가 어떤 선수를 응원하는지 알 수 없습니다.</p>
+
+<h2>4. 경기 정보와 이미지</h2>
+<ul>
+  <li>경기 일정과 선수 목록은 Google Cloud(Firestore)에서 받아 옵니다.</li>
+  <li>팀·리그 로고 이미지는 API-Football(media.api-sports.io)에서 받아 옵니다.</li>
+</ul>
+<p>인터넷으로 데이터를 받는 과정에서 각 서비스 제공자에게 기기의 IP 주소 등 일반적인 접속 정보가 전달될 수 있습니다. 개발자는 이를 사용자 식별에 사용하지 않습니다.</p>
+
+<h2>5. 권한</h2>
+<p>앱은 알람 기능을 위해서만 다음 권한을 사용합니다: 알림 표시, 정확한 시각의 알람, 잠금 화면 위 알람 화면(전체 화면 알림), 재부팅 후 알람 복구, 알람 소리 재생과 진동. 이 권한으로 개인정보를 수집하지 않습니다.</p>
+
+<h2>6. 익명 사용 통계</h2>
+<p>앱을 고치고 알람이 제대로 울리는지 확인하기 위해 Google Firebase Analytics로 익명 사용 통계를 수집합니다.</p>
+<ul>
+  <li>수집하는 것: 어떤 화면을 열었는지, 온보딩 진행·권한 허용 여부, 알람이 울렸는지와 끄기까지 걸린 시간, 경기별 받는 방식을 바꾼 기록, 데이터를 받지 못한 오류, 앱 버전·기기 종류·OS 버전·대략적인 국가 같은 일반 정보, Firebase가 만드는 익명 설치 식별자(app-instance ID)</li>
+  <li>수집하지 않는 것: 이름·이메일·전화번호·정확한 위치·연락처, 광고 ID</li>
+</ul>
+<p>데이터는 암호화되어 전송되며 Google(Firebase)이 처리합니다. 통계는 앱 개선 목적으로만 사용합니다. <strong>설정 &gt; 개인정보 &gt; '익명 사용 통계 보내기'</strong>를 끄면 언제든 수집을 멈출 수 있습니다.</p>
+
+<h2>7. 광고</h2>
+<p>현재 버전에는 광고가 없습니다. 추후 무료 버전에 광고(Google AdMob)를 추가하게 되면, 그 전에 이 방침을 갱신하겠습니다.</p>
+
+<h2>8. 정보의 판매·공유</h2>
+<p>개발자는 사용자 정보를 판매하거나 마케팅 목적으로 제3자와 공유하지 않습니다.</p>
+
+<h2>9. 아동</h2>
+<p>이 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+<h2>10. 방침의 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다.</p>
+
+<h2>11. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:pixelspark.dev@gmail.com">pixelspark.dev@gmail.com</a> (Pixel Spark)</p>
+
+<hr>
+
+<!-- ============ 日本語 ============ -->
+<div lang="ja">
+<h1 id="ja">プライバシーポリシー — 선발 알람（スタメンアラーム）</h1>
+<p class="meta">施行日：2026年12月17日</p>
+
+<p><strong>선발 알람</strong>（以下「本アプリ」）は、応援しているサッカー選手がスタメンに入ったときだけアラームを鳴らす Android アプリです。本アプリは会員登録やログインなしで動作し、氏名・メールアドレス・電話番号・位置情報など、個人を特定できる情報を収集しません。</p>
+
+<h2>1. 端末内にのみ保存する情報</h2>
+<p>以下の情報はご利用の端末内にのみ保存され、開発者に送信されることはありません。</p>
+<ul>
+  <li>応援している選手、アラーム設定（キックオフの何分前か、睡眠時間、音・バイブレーションなど）</li>
+  <li>試合日程とスタメン結果（アラームを設定するための写し）</li>
+  <li>試合ごとに選んだ受け取り方（アラーム・お知らせ・受け取らない）</li>
+</ul>
+<p>アプリを削除すると、これらの情報も削除されます。</p>
+
+<h2>2. Android の自動バックアップ</h2>
+<p>Android の自動バックアップが有効な場合、上記1の設定情報はご本人の Google アカウントのバックアップ領域に保存され、機種変更や再インストール時に復元されます。このバックアップは Google が管理しており、開発者は内容を見ることができません。端末の［設定］＞［Google］＞［バックアップ］から無効化・削除できます。</p>
+
+<h2>3. 通知（プッシュ）</h2>
+<p>スタメンかどうかをお知らせするため、Google の Firebase Cloud Messaging（FCM）を使用します。本アプリは選んだ選手の通知トピックを購読し、その際 Google が端末へ通知を届けるための識別子を発行します。開発者のサーバーはこの識別子を受け取らず保存もせず、選手ごとのトピックにのみ通知を送ります。そのため、開発者は誰がどの選手を応援しているかを知ることはできません。</p>
+
+<h2>4. 試合情報と画像</h2>
+<ul>
+  <li>試合日程と選手一覧は Google Cloud（Firestore）から取得します。</li>
+  <li>チーム・リーグのロゴ画像は API-Football（media.api-sports.io）から取得します。</li>
+</ul>
+<p>インターネット経由でデータを取得する際、各サービス提供者に IP アドレスなどの一般的な接続情報が伝わる場合があります。開発者はこれを利用者の特定には使用しません。</p>
+
+<h2>5. 権限</h2>
+<p>本アプリはアラーム機能のためにのみ、次の権限を使用します：通知の表示、正確な時刻のアラーム、ロック画面上のアラーム画面（全画面通知）、再起動後のアラーム復元、アラーム音の再生とバイブレーション。これらの権限で個人情報を収集することはありません。</p>
+
+<h2>6. 匿名の利用統計</h2>
+<p>アプリの改善とアラームが確実に鳴っているかの確認のため、Google Firebase Analytics で匿名の利用統計を収集します。</p>
+<ul>
+  <li>収集するもの：開いた画面、初期設定の進み具合と権限の許可状況、アラームが鳴ったかと止めるまでの時間、試合ごとの受け取り方の変更、データ取得の失敗、アプリのバージョン・端末の種類・OS バージョン・おおよその国などの一般情報、Firebase が生成する匿名のインストール識別子（app-instance ID）</li>
+  <li>収集しないもの：氏名・メールアドレス・電話番号・正確な位置情報・連絡先・広告 ID</li>
+</ul>
+<p>データは暗号化して送信され、Google（Firebase）が処理します。統計はアプリ改善の目的にのみ使用します。<strong>［設定］＞［個人情報］＞［匿名の利用統計を送信］</strong>をオフにすると、いつでも収集を停止できます。</p>
+
+<h2>7. 広告</h2>
+<p>現在のバージョンには広告はありません。今後、無料版に広告（Google AdMob）を追加する場合は、事前に本ポリシーを更新します。</p>
+
+<h2>8. 情報の販売・共有</h2>
+<p>開発者は利用者の情報を販売したり、マーケティング目的で第三者と共有したりしません。</p>
+
+<h2>9. 子ども</h2>
+<p>本アプリは13歳未満の子どもを対象としておらず、子どもの個人情報を故意に収集することはありません。</p>
+
+<h2>10. ポリシーの変更</h2>
+<p>本ポリシーを変更する場合は、新しい施行日とともにこのページに掲載します。</p>
+
+<h2>11. お問い合わせ</h2>
+<p>個人情報に関するお問い合わせ：<a href="mailto:pixelspark.dev@gmail.com">pixelspark.dev@gmail.com</a>（Pixel Spark）</p>
+</div>
+
+<hr>
+
+<!-- ============ ENGLISH ============ -->
+<div lang="en">
+<h1 id="en">Privacy Policy — Starter Alarm (선발 알람)</h1>
+<p class="meta">Effective: December 17, 2026</p>
+
+<p><strong>Starter Alarm</strong> ("the app") is an Android app that rings an alarm only when the football player you follow is in the starting lineup. The app works without sign-up or login and does not collect personally identifiable information such as your name, email, phone number, or location.</p>
+
+<h2>1. Information stored only on your device</h2>
+<p>The following stays on your device and is never sent to the developer:</p>
+<ul>
+  <li>the player you follow and your alarm settings (minutes before kickoff, sleep hours, sound, vibration, etc.);</li>
+  <li>match schedules and lineup results (a local copy used to set alarms);</li>
+  <li>the delivery mode you chose for each match (alarm, notification, or off).</li>
+</ul>
+<p>Uninstalling the app deletes this information.</p>
+
+<h2>2. Android Auto Backup</h2>
+<p>If Android Auto Backup is enabled, the settings in section 1 are saved to your own Google account backup so they can be restored on a new device or after reinstalling. This backup is managed by Google; the developer cannot see its contents. You can turn it off or delete it in your device's Settings &gt; Google &gt; Backup.</p>
+
+<h2>3. Notifications (push)</h2>
+<p>To tell you whether your player starts, the app uses Google Firebase Cloud Messaging (FCM). The app subscribes to a topic for the player you chose, and Google issues an identifier to deliver notifications to your device. The developer's server does not receive or store this identifier and sends notifications only to per-player topics, so the developer cannot know who follows which player.</p>
+
+<h2>4. Match data and images</h2>
+<ul>
+  <li>Match schedules and the player list are loaded from Google Cloud (Firestore).</li>
+  <li>Team and league logos are loaded from API-Football (media.api-sports.io).</li>
+</ul>
+<p>As with any internet request, these providers may receive standard connection information such as your IP address. The developer does not use it to identify you.</p>
+
+<h2>5. Permissions</h2>
+<p>The app uses the following permissions only for its alarm features: posting notifications, exact alarms, a full-screen alarm over the lock screen, restoring alarms after reboot, and playing alarm sound and vibration. They are not used to collect personal information.</p>
+
+<h2>6. Anonymous usage statistics</h2>
+<p>To improve the app and check that alarms work reliably, we collect anonymous usage statistics with Google Firebase Analytics.</p>
+<ul>
+  <li>What is collected: which screens are opened, onboarding progress and permission results, whether an alarm rang and how long it took to dismiss, changes to per-match delivery modes, data loading errors, general information such as app version, device model, OS version and approximate country, and an anonymous installation identifier (app-instance ID) generated by Firebase.</li>
+  <li>What is not collected: name, email, phone number, precise location, contacts, or the advertising ID.</li>
+</ul>
+<p>Data is transmitted encrypted and processed by Google (Firebase). It is used only to improve the app. You can stop collection at any time in <strong>Settings &gt; Privacy &gt; "Send anonymous usage statistics"</strong>.</p>
+
+<h2>7. Ads</h2>
+<p>The current version contains no ads. If ads (Google AdMob) are added to the free version in the future, this policy will be updated beforehand.</p>
+
+<h2>8. Selling or sharing data</h2>
+<p>The developer does not sell user information or share it with third parties for marketing.</p>
+
+<h2>9. Children</h2>
+<p>The app is not directed to children under 13 and does not knowingly collect their personal information.</p>
+
+<h2>10. Changes</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+<h2>11. Contact</h2>
+<p>Privacy questions: <a href="mailto:pixelspark.dev@gmail.com">pixelspark.dev@gmail.com</a> (Pixel Spark)</p>
+</div>
+
+</body>
+</html>
